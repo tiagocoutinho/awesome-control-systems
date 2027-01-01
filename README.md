@@ -28,6 +28,7 @@ Leveraging the balance is only possible with your help. PRs are most welome. The
 * [NICOS](https://nicos-controls.org/) - a network-based control system written for neutron scattering instruments, originally at the MLZ. Its main goals are flexibility, ease of use and maintenance, and reusability.
 * [Tango](https://tango-controls.org) - a free open source device-oriented toolkit for controlling any kind of hardware or software and building SCADA (supervisory control and data acquisition) system
 * [Unicos](https://unicos.web.cern.ch/) - a CERN-made framework to develop industrial control applications. It deals with the two upper layers of a classical control system: Supervision and Control
+* [BotsTest AI Lab](https://ai.botstest.com/) - Browser-based URDF/MJCF/SDF/USDA/GLB 3D robot inspector and multi-engine closed-loop control simulator (PID, LQR, MPC, ADRC, Impedance) supporting 74 official robot models.
 
 
 ## Orchestrators
